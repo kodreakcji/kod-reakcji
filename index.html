@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kod reakcji | E-book o scrollowaniu i odzyskiwaniu wyboru</title>
+<meta name="description" content="Praktyczny e-book (PDF, 24 strony): dlaczego trudno przestać scrollować i jak odzyskać wybór. Plan na 7 dni i karty pracy.">
+<meta property="og:title" content="Kod reakcji. Dlaczego scrollujesz i jak odzyskać wybór">
+<meta property="og:description" content="E-book PDF, 24 strony, plan na 7 dni i karty pracy.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E1030">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E1030'/%3E%3Ccircle cx='50' cy='50' r='34' fill='none' stroke='%2338E1FF' stroke-width='7' stroke-dasharray='150 64'/%3E%3Ccircle cx='50' cy='50' r='21' fill='none' stroke='%23F4F6FF' stroke-width='7' stroke-dasharray='90 42'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23FF6B6B'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0E1030;--panel:#1C2052;--cy:#38E1FF;--co:#FF6B6B;--wh:#F4F6FF;--dim:#9AA0C8;--lime:#C8FF3D;--ink:#0B1026}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--wh);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:22px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em;font-size:20px;text-decoration:none}
+.brand b{color:var(--cy)}
+.hero{display:grid;gap:36px;padding:28px 20px 64px;align-items:center}
+@media(min-width:860px){.hero{grid-template-columns:1.1fr .9fr;padding:48px 20px 88px}}
+.tag{display:inline-block;background:var(--panel);color:var(--cy);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:99px}
+h1{font-size:clamp(36px,7vw,60px);line-height:1.05;margin:18px 0 16px;font-weight:800}
+h1 span{color:var(--cy)}
+.lead{color:var(--dim);font-size:18px;max-width:520px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.facts span{border:1px solid #2c326e;border-radius:99px;padding:6px 14px;font-size:14px;color:var(--wh)}
+.btn{display:inline-block;background:var(--co);color:var(--ink);font-weight:800;font-size:18px;padding:17px 34px;border-radius:99px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.off{background:var(--panel);color:var(--dim);pointer-events:none}
+.price{margin-left:14px;font-weight:700;color:var(--dim)}
+.cover{justify-self:center;width:min(78vw,330px);aspect-ratio:3/4.24;background:#0B1026;border-radius:12px;position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55);transform:rotate(-3deg)}
+.cover svg{position:absolute;right:-70px;top:-60px;width:340px;opacity:.5}
+.cover .t{position:absolute;left:8%;bottom:34%;font-weight:800;font-size:clamp(34px,9vw,46px);line-height:1}
+.cover .t i{font-style:normal;color:var(--lime);display:block}
+.cover .s{position:absolute;left:8%;bottom:20%;font-size:13px;line-height:1.35;color:#d6d9ee}
+.cover .k{position:absolute;left:8%;top:7%;font-size:10px;letter-spacing:.14em;color:var(--lime);font-weight:700}
+section{padding:60px 0;border-top:1px solid #20255a}
+h2{font-size:clamp(28px,5vw,40px);line-height:1.15;margin-bottom:14px;font-weight:800}
+.sub{color:var(--dim);max-width:640px;margin-bottom:32px}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--panel);border-radius:20px;padding:22px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--dim);font-size:15.5px}
+.num{font-size:34px;font-weight:800;color:var(--cy);line-height:1}
+.chap{display:flex;gap:18px;align-items:flex-start}
+.plan{display:grid;gap:14px}
+@media(min-width:760px){.plan{grid-template-columns:1fr 1fr}}
+.plan .card{border-left:6px solid var(--cy)}
+.plan .card.b{border-left-color:var(--co)}
+.plan ul{list-style:none;color:var(--dim);font-size:15.5px;margin-top:8px}
+.plan li{padding:5px 0}
+.plan li b{color:var(--wh)}
+.src li{background:var(--panel);border-radius:14px;padding:14px 18px;list-style:none;margin-bottom:10px}
+.src b{color:var(--cy)}
+.src span{color:var(--dim);font-size:15px;display:block}
+details{background:var(--panel);border-radius:16px;padding:18px 22px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;font-size:17px}
+details p{color:var(--dim);margin-top:10px}
+.note{color:var(--dim);font-size:14px;margin-top:22px}
+.final{text-align:center;padding:76px 0}
+.final .lead{margin:0 auto 28px}
+footer{border-top:1px solid #20255a;padding:30px 0 50px;color:var(--dim);font-size:14px}
+footer a{margin-right:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#">
+<svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="#38E1FF" stroke-width="7" stroke-dasharray="190 74" stroke-linecap="round" transform="rotate(-60 50 50)"/><circle cx="50" cy="50" r="28" fill="none" stroke="#F4F6FF" stroke-width="7" stroke-dasharray="120 56" stroke-linecap="round" transform="rotate(20 50 50)"/><circle cx="50" cy="50" r="14" fill="none" stroke="#38E1FF" stroke-width="7" stroke-dasharray="60 28" stroke-linecap="round" transform="rotate(100 50 50)"/><circle cx="50" cy="50" r="5" fill="#FF6B6B"/></svg>
+KOD <b>REAKCJI</b></a>
+</div></header>
+
+<main>
+<div class="wrap hero">
+<div>
+<span class="tag">E-book PDF</span>
+<h1>Dlaczego scrollujesz i jak <span>odzyskać wybór</span></h1>
+<p class="lead">Praktyczny przewodnik o tym, jak działa nawyk przewijania. Bez wstydu, bez skrajności, z planem na 7 dni.</p>
+<div class="facts"><span>24 strony</span><span>Plan na 7 dni</span><span>Karty pracy</span><span>Dostęp od razu</span></div>
+<p><a class="btn" id="buy" href="#kup">Kup e-book</a><span class="price" id="price"></span></p>
+</div>
+<div class="cover" role="img" aria-label="Okładka e-booka Kod reakcji">
+<span class="k">MÓZG / NAWYKI / UWAGA</span>
+<svg viewBox="0 0 200 200" fill="none" stroke="#1f2a55"><circle cx="100" cy="100" r="95"/><circle cx="100" cy="100" r="75"/><circle cx="100" cy="100" r="55"/><circle cx="100" cy="100" r="35"/><circle cx="100" cy="100" r="9" fill="#C8FF3D" stroke="none"/></svg>
+<div class="t">KOD<i>REAKCJI</i></div>
+<div class="s">Dlaczego scrollujesz<br>i jak odzyskać wybór</div>
+</div>
+</div>
+
+<section><div class="wrap">
+<h2>Znasz to?</h2>
+<p class="sub">Większość z nas nie decyduje się na godzinę scrollowania. Ono po prostu się dzieje.</p>
+<div class="grid g3">
+<div class="card"><h3>„Jeszcze jeden filmik”</h3><p>Otwierasz aplikację na chwilę, a po godzinie nie wiesz, gdzie się podziała.</p></div>
+<div class="card"><h3>Sięgasz bez myślenia</h3><p>Telefon jest w ręce, zanim zdążysz zapytać, po co go bierzesz.</p></div>
+<div class="card"><h3>Cisza jest niewygodna</h3><p>Kolejka, winda, chwila bez bodźców i od razu przewijasz.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Co jest w środku</h2>
+<p class="sub">Krótkie rozdziały, tabele i ramki „sprawdź na sobie”. Całość przeczytasz w około 30 minut.</p>
+<div class="grid g2">
+<div class="card chap"><div class="num">1</div><div><h3>Autopilot</h3><p>Jak sygnał zamienia się w odruch.</p></div></div>
+<div class="card chap"><div class="num">2</div><div><h3>Dopamina: fakty i mity</h3><p>Chcenie to nie to samo co lubienie.</p></div></div>
+<div class="card chap"><div class="num">3</div><div><h3>Jeszcze jeden filmik</h3><p>Dlaczego koniec tak trudno znaleźć.</p></div></div>
+<div class="card chap"><div class="num">4</div><div><h3>Uwaga i koncentracja</h3><p>Co mówią badania, a czego nie.</p></div></div>
+<div class="card chap"><div class="num">5</div><div><h3>Twoje wyzwalacze</h3><p>Rano i wieczorem, i czym je zastąpić.</p></div></div>
+<div class="card chap"><div class="num">6</div><div><h3>Plan na 7 dni i karty pracy</h3><p>Eksperyment zamiast testu charakteru.</p></div></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Plan na 7 dni</h2>
+<p class="sub">Małe kroki, które możesz zrobić dziś. Bez rewolucji.</p>
+<div class="plan">
+<div class="card"><h3>Dni 1–4: zobacz i utrudnij</h3><ul><li><b>Dzień 1:</b> pomiar, ile czasu naprawdę spędzasz</li><li><b>Dzień 2:</b> sygnały, czyli powiadomienia w paczkach</li><li><b>Dzień 3:</b> odłączenie jednej aplikacji</li><li><b>Dzień 4:</b> minutnik przed otwarciem feedu</li></ul></div>
+<div class="card b"><h3>Dni 5–7: zastąp i wybierz</h3><ul><li><b>Dzień 5:</b> bloki bez telefonu w innym miejscu</li><li><b>Dzień 6:</b> sen i poranek bez ekranu</li><li><b>Dzień 7:</b> przegląd wyników i zasady na kolejne 3 tygodnie</li></ul></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Oparty na badaniach</h2>
+<p class="sub">Bez straszenia i bez obietnic cudów. Tam, gdzie badania są korelacyjne albo sporne, e-book to mówi wprost.</p>
+<ul class="src">
+<li><b>Nguyen i in., 2025</b><span>Psychological Bulletin, krótkie wideo a uwaga</span></li>
+<li><b>Berridge i Robinson</b><span>Chcenie a lubienie</span></li>
+<li><b>Schultz</b><span>Błąd przewidywania nagrody</span></li>
+<li><b>Fitz i in., 2019</b><span>Powiadomienia dostarczane w paczkach</span></li>
+<li><b>Lally i in., 2010</b><span>Ile trwa budowanie nawyku</span></li>
+</ul>
+<p class="note">Pełna lista źródeł jest na końcu e-booka.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Pytania</h2>
+<details><summary>W jakim formacie jest e-book?</summary><p>PDF, 24 strony. Otwiera się na telefonie, tablecie i komputerze.</p></details>
+<details><summary>Kiedy dostanę dostęp?</summary><p>Zaraz po opłaceniu zamówienia, według instrukcji z platformy płatności.</p></details>
+<details><summary>Czy to terapia albo diagnoza?</summary><p>Nie. To materiał edukacyjny. Jeśli korzystanie z telefonu wiąże się z silnym lękiem, obniżonym nastrojem, bezsennością lub zaniedbywaniem ważnych spraw, porozmawiaj z psychologiem lub lekarzem.</p></details>
+<details><summary>Czy muszę rezygnować z social mediów?</summary><p>Nie. E-book nie namawia do życia bez internetu. Pokazuje, gdzie możesz coś zmienić, jeśli chcesz.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+<h2>Odzyskaj wybór</h2>
+<p class="lead">Zacznij od planu na 7 dni. To eksperyment, nie test charakteru.</p>
+<p><a class="btn" id="buy2" href="#kup">Kup e-book</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><a href="polityka-prywatnosci.html">Polityka prywatności</a><a href="regulamin.html">Regulamin</a></p>
+<p style="margin-top:10px">© Kod reakcji. Materiał edukacyjny, nie diagnoza ani terapia.</p>
+</div></footer>
+
+<script>
+/* Uzupełnij po dodaniu produktu w Naffy */
+var BUY_URL="";      /* np. "https://..." (link do płatności) */
+var PRICE="";        /* np. "39 zł" */
+(function(){
+  var ids=["buy","buy2"];
+  ids.forEach(function(id){
+    var a=document.getElementById(id);
+    if(BUY_URL){a.href=BUY_URL;}else{a.classList.add("off");a.textContent="Link do zakupu wkrótce";}
+  });
+  if(PRICE){document.getElementById("price").textContent=PRICE;}
+})();
+</script>
+</body>
+</html>
